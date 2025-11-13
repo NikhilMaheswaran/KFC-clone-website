@@ -1,0 +1,20 @@
+/* --- ADD THIS TO THE END OF Home.css --- */
+
+.category-link {
+  text-decoration: none; /* Removes the underline */
+  color: inherit; /* Makes the text color normal */
+  display: block; /* Helps the link fill the space */
+  height: 100%; /* Makes the link fill the column height */
+}
+
+.category-link:hover {
+  color: inherit; /* Keeps text color normal on hover */
+  text-decoration: none; /* Removes underline on hover */
+}
+
+/* Adds a subtle zoom effect to the card on hover */
+.category-link .card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}

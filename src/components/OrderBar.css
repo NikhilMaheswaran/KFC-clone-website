@@ -1,0 +1,26 @@
+.order-bar-container {
+  background-color: #202124;
+  padding: 20px 0;
+}
+
+.order-bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Allows stacking on small screens */
+  gap: 20px;
+}
+
+.order-bar-content h4 {
+  color: white;
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+/* On small screens, center everything */
+@media (max-width: 768px) {
+  .order-bar-content {
+    justify-content: center;
+    text-align: center;
+  }
+}

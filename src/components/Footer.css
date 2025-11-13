@@ -1,0 +1,38 @@
+.footer-container{
+    background-color: #202124;
+    color: whitesmoke;
+    padding: 40px 0 20px 0;
+    margin-top: 50px; /* Add space above the footer */
+}
+
+.footer-col h5 {
+    color: #e4002b;
+    margin-bottom: 15px;
+}
+
+.footer-col ul{
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    color: #ccc;
+    text-decoration: none;
+}
+.footer-col ul li a:hover {
+    color: #fff;
+}
+
+.copyr{
+    color: #aaa;
+    text-align: center; /* Center the text */
+    padding-top: 20px;
+    border-top: 1px solid #444;
+    margin-top: 20px;
+    font-size: 0.9em;
+    /* Removed fixed width */
+}

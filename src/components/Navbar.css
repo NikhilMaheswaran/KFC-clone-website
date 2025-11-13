@@ -1,0 +1,145 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  /* Added for responsiveness */
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #e4002b;
+  font-size: 1.8rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 100px; /* Kept 40px gap as requested before */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #e4002b;
+}
+
+/* --- NEW: Wrapper for search and cart --- */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap; /* Allow wrapping */
+  justify-content: center;
+}
+/* --- End New --- */
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background: #f5f5f5;
+  border-radius: 25px;
+  padding: 5px 10px;
+}
+
+.search-container input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 8px;
+  font-size: 0.95rem;
+  width: 150px;
+  transition: width 0.3s ease;
+}
+
+.search-container input:focus {
+  width: 200px;
+}
+
+.search-container button {
+  background-color: #e4002b;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 25px;
+  margin-left: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.search-container button:hover {
+  background: #c10025;
+  transform: scale(1.05);
+}
+
+/* --- NEW: Cart Status Styling --- */
+.cart-status {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.cart-status:hover {
+  color: #e4002b;
+}
+/* --- End New --- */
+
+/* --- Updated Responsive Design --- */
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 1rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; /* Smaller gap on mobile */
+  }
+
+  .nav-right {
+    justify-content: center;
+  }
+
+  .search-container input {
+    width: 120px;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo {
+    font-size: 1.4rem;
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+  
+  /* Stack search and cart on smallest screens */
+  .nav-right {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .search-container button {
+    padding: 6px 10px;
+  }
+}

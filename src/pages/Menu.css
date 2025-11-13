@@ -1,0 +1,97 @@
+/* Removed all old .list, .nik, .sidenavbar, and .menu fixed-position styles */
+
+.sidenavbar {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  
+  /* --- This makes the sidebar "sticky" --- */
+  position: sticky;
+  top: 90px; /* 70px navbar height + 20px buffer */
+  /* --- End sticky --- */
+
+  /* Ensure it doesn't overflow the screen */
+  max-height: calc(100vh - 100px); 
+  overflow-y: auto; /* Allow sidebar to scroll if it's too tall */
+}
+
+.sidenavbar h3 {
+  border-bottom: 2px solid #e4002b;
+  padding-bottom: 10px;
+  font-weight: bold;
+}
+
+/* --- UPDATED THIS SECTION --- */
+
+/* This is the main class for each sidebar item */
+.sidenavbar-item {
+  font-weight: 500;
+  border-radius: 5px;
+  margin-bottom: 5px; /* Adds space BETWEEN items */
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  /* Removed padding from here */
+}
+
+/* This styles the link *inside* the item */
+.sidenavbar-item a {
+  text-decoration: none;
+  color: #333;
+  display: block; /* Make the link fill the item */
+  width: 100%;
+  padding: 12px 10px; /* Adds space INSIDE each item (This is the fix) */
+}
+
+/* Style for the active menu item */
+.sidenavbar-item.active {
+  background-color: #f8f9fa; /* A light background for active */
+  border-left: 3px solid #e4002b;
+}
+
+/* Make the active item's text bold and red */
+.sidenavbar-item.active a {
+  color: #e4002b;
+  font-weight: bold;
+}
+
+/* Hover effect for non-active items */
+.sidenavbar-item:not(.active):hover {
+  background-color: #f0f0f0;
+}
+.sidenavbar-item:not(.active):hover a {
+  color: #333; /* Keep text color normal on hover, only bg changes */
+}
+
+/* --- END UPDATED SECTION --- */
+
+
+.menu-content h3 {
+  font-weight: bold;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.menu-content .card {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border: none;
+  border-radius: 10px;
+}
+
+.menu-content .card-body {
+  text-align: center;
+}
+
+/* On small screens, the sidebar will stack on top. Add some margin. */
+@media (max-width: 991px) {
+  .menu-content {
+    margin-top: 30px;
+  }
+}
+/* New style for the price on the card */
+.menu-content .card-price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 15px;
+}

@@ -1,0 +1,19 @@
+/* .apply is now .action-btn in App.css */
+/* .cards layout is now .row in Deals.jsx */
+/* .j is now handled by Bootstrap's grid and .d-flex */
+
+.hero-image-container {
+  text-align: center;
+}
+.hero-image-container img {
+  max-width: 100%;
+}
+
+.deals-page .card {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border: none;
+  border-radius: 10px;
+}
+.deals-page .card-body {
+  text-align: center;
+}
